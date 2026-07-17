@@ -1,4 +1,4 @@
-# main.py  --  RACHEL'S FATIGUE FIGHTER v6.0 (programme menu edition)
+# main.py  --  SPiN v6.0 (programme menu edition)
 # KEY1 opens the menu. KEY0 cycles (and cancels deeper in). KEY1 confirms:
 # short press = start now, long hold = delayed start into the cheap window.
 
