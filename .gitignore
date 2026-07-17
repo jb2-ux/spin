@@ -1,0 +1,15 @@
+# Never commit real credentials/entity IDs
+secrets.py
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.mpy
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local Thonny/PC leftovers
+*.bak
